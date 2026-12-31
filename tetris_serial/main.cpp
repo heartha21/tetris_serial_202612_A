@@ -525,6 +525,8 @@ void line_check(int line_num)
         // 점수 : 한 줄 없앨 때 10 점 가산점.
         global_var_p->block_var_p->total_score += 10;
         caculate_score(global_var_p->block_var_p->total_score);
+        //----------------------------
+        serial_write("ihaha\r\n", 6);
     }
 }
 
@@ -639,6 +641,7 @@ void main()
 {
     //------------------------------
     init_func();
+    serial_func_init(L"COM4");
     //------------------------------
     make_background();
     make_background_value();
@@ -742,7 +745,7 @@ void main()
         //----------------------------------
         if (global_var_p->block_var_p->count == 30) // 10 ms * 100 = 1000 ms(1 SEC)
         {
-            serial_write("haha\r\n", 6);
+            /*serial_write("ihaha\r\n", 6);*/
 
             global_var_p->block_var_p->count = 0;
             //-----------------

@@ -28,7 +28,7 @@ void serial_read(const char* read_data, int len)
 
     if (read_data[0] == 'i')
     {
-        //insert_line();
+        insert_line();
     }
 }
 
